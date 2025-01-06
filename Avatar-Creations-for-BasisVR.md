@@ -19,6 +19,7 @@ This tutorial is meant to get a basic avatar into BasisVR. You must already have
 ![image](https://github.com/user-attachments/assets/36178fc2-8393-4fb0-a228-786b2e02c4ea)
 
 7. Add the project from Basis-main\Basis
+
 ![image](https://github.com/user-attachments/assets/76832ff0-7afc-49b6-a1e0-b5bad1f306b2)
 
 8. Open the project (make sure you open in the right version of unity if you have more than one version installed)

@@ -67,7 +67,7 @@ This tutorial is meant to get a basic avatar into BasisVR. You must already have
 
 19. We will not be added jiggle physics, please refer to the [basis wiki](https://github.com/BasisVR/Basis/wiki/Avatars#jiggles-optional) for that info.  
 
-20. You should be able to us any URP Shader you want. Here is a free [toon shader](https://assetstore.unity.com/packages/vfx/shaders/urp-simple-toon-shader-243515). 
+20. You should be able to us any URP Shader you want if you want to change shaders. 
 
 21. Click Avatar Bundle
 

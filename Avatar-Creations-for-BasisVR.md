@@ -65,9 +65,10 @@ This tutorial is meant to get a basic avatar into BasisVR. You must already have
 
 ![image](https://github.com/user-attachments/assets/1858dd7a-e2f1-4119-aa1a-d20b60854192)
 
-19. We will not be added jiggle physics, please refer to the basis wiki for that info.  
+19. We will not be added jiggle physics, please refer to the [basis wiki](https://github.com/BasisVR/Basis/wiki/Avatars#jiggles-optional) for that info.  
 
 20. Click Avatar Bundle
+
 ![image](https://github.com/user-attachments/assets/ca53b33e-367a-408c-a804-43392d4026a1)
 
 21. Upload the .BasisEncyptedBundle and .BasisEncyptedMeta to direct linking host. Read [Basis Wiki](https://github.com/BasisVR/Basis/wiki/Avatars#uploading-your-avatar) for using Google Drive.

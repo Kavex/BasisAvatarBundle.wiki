@@ -1,4 +1,6 @@
-# A to Z Uploading an Avatar
+# Easy A to Z Uploading an Avatar
+
+This tutorial is meant to get a basic avatar into BasisVR. You must already have some skill with unity. 
 
 1. Install [Unity Hub](https://unity.com/download) 
 

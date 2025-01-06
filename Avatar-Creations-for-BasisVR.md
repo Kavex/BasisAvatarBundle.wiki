@@ -61,7 +61,7 @@ This tutorial is meant to get a basic avatar into BasisVR. You must already have
 
 ![image](https://github.com/user-attachments/assets/6de8dbac-9d38-498a-b69e-032c244fdc1c)
 
-18. Add your blink blendshape. Mush like the viseme you may already have a blink built in
+18. Add your blink blendshape. Much like the visemes, you may already have a blink built in. if not then you will not blink. 
 
 ![image](https://github.com/user-attachments/assets/1858dd7a-e2f1-4119-aa1a-d20b60854192)
 

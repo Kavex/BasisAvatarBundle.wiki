@@ -67,17 +67,19 @@ This tutorial is meant to get a basic avatar into BasisVR. You must already have
 
 19. We will not be added jiggle physics, please refer to the [basis wiki](https://github.com/BasisVR/Basis/wiki/Avatars#jiggles-optional) for that info.  
 
-20. Click Avatar Bundle
+20. You should be able to us any URP Shader you want. Here is a free [toon shader](https://assetstore.unity.com/packages/vfx/shaders/urp-simple-toon-shader-243515). 
+
+21. Click Avatar Bundle
 
 ![image](https://github.com/user-attachments/assets/ca53b33e-367a-408c-a804-43392d4026a1)
 
-21. Upload the .BasisEncyptedBundle and .BasisEncyptedMeta to direct linking host. Read [Basis Wiki](https://github.com/BasisVR/Basis/wiki/Avatars#uploading-your-avatar) for using Google Drive.
+22. Upload the .BasisEncyptedBundle and .BasisEncyptedMeta to direct linking host. Read [Basis Wiki](https://github.com/BasisVR/Basis/wiki/Avatars#uploading-your-avatar) for using Google Drive.
 
 ![image](https://github.com/user-attachments/assets/65f5e3a1-5b13-464c-8a4d-795d3fe1caea)
 
-22. Save the do not upload password otherwise you will not be able to decode the avatar
+23. Save the do not upload password otherwise you will not be able to decode the avatar
 
-23. In Basis when you open avatar you can paste in the links for the .BasisEncyptedBundle and .BasisEncyptedMeta then paste in the long password from dontuploadmepassword.txt
+24. In Basis when you open avatar you can paste in the links for the .BasisEncyptedBundle and .BasisEncyptedMeta then paste in the long password from dontuploadmepassword.txt
 
 
 

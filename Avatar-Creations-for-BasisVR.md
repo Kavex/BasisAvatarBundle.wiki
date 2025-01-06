@@ -45,7 +45,7 @@ This tutorial is meant to get a basic avatar into BasisVR. You must already have
 
 ![image](https://github.com/user-attachments/assets/2cdae041-207a-4a99-81c0-7ff5fee7201d)
 
-14. (Must Do) Add a name or description 
+14. (Must Do) Add a name and description (make it simple if you want but must have data in them)
 
 ![image](https://github.com/user-attachments/assets/3253213a-4b11-4260-9af9-866d518e10d2)
 

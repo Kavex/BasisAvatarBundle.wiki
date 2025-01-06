@@ -6,7 +6,7 @@ This tutorial is meant to get a basic avatar into BasisVR. You must already have
 
 2. Install [Unity 6 6000.0.29f1](https://unity.com/releases/editor/archive): unityhub://6000.0.29f1/9fafe5c9db65
 
-3. When installing make sure you also install the **Windows Build Support (IL2CPP)** module. If you miss added the module you can always go back to **Installs** in the unity hub and click on the gear icon and add the module
+3. When installing make sure you also install the **Windows Build Support (IL2CPP)** module. If you miss adding the module you can always go back to **Installs** in the unity hub and click on the gear icon and add the module
 
 ![image](https://github.com/user-attachments/assets/15ad301d-946c-4638-9758-4d0243ca1698)
 

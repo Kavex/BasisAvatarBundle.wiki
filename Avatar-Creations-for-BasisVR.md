@@ -41,7 +41,7 @@ This tutorial is meant to get a basic avatar into BasisVR. You must already have
 
 ![image](https://github.com/user-attachments/assets/2818650d-fb4a-4788-b50f-d262c827c18c)
 
-13. Add new component to the root of the avatar
+13. Add new component to the root of the avatar: **Basis Avatar**
 
 ![image](https://github.com/user-attachments/assets/2cdae041-207a-4a99-81c0-7ff5fee7201d)
 
